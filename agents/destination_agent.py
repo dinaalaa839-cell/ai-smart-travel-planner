@@ -40,6 +40,22 @@ def save_cache(data: DestinationData) -> None:
     (CACHE_DIR / f"{_key(data.city)}.json").write_text(data.model_dump_json(indent=2), encoding="utf-8")
 
 
+def load_curated(city: str) -> DestinationData | None:
+    """بيانات مظبوطة يدويا للمدن الشهيرة (من data/mock_destinations.json)."""
+    if MOCK_FILE.exists():
+        mocks = json.loads(MOCK_FILE.read_text(encoding="utf-8"))
+        if _key(city) in mocks:
+            return DestinationData.model_validate(mocks[_key(city)])
+    return None
+
+
+def _refresh_live_facts(data: DestinationData) -> None:
+    """الطقس والعملة دايما من الـ API الحي، حتى لو الأماكن جاهزة."""
+    geo = w.geocode(data.city)
+    data.weather = w.get_weather(geo["lat"], geo["lon"])
+    data.currency = c.get_currency(geo["country_code"])
+
+
 def load_fallback(city: str) -> DestinationData | None:
     f = CACHE_DIR / f"{_key(city)}.json"
     if f.exists():
@@ -95,7 +111,9 @@ def _build_with_llm(raw: dict, preferences: str) -> DestinationData:
         "You are a destination research expert for a travel planner.\n"
         f"User preferences: {preferences or 'none'}\n\n"
         "From the raw data below, produce the DestinationData:\n"
-        "- Keep the 6-8 best attractions matching the preferences; clean up their descriptions (1-2 sentences).\n"
+        "- The candidate list may be low quality (nearest Wikipedia articles). Choose the 6-8 most famous, genuinely visit-worthy\n"
+        "  attractions of the city using your own knowledge too; ignore candidates that are not tourist sights.\n"
+        "- Match the user's preferences; write each description in 1-2 sentences.\n"
         "- Set realistic estimated_cost_usd per person (0 if free) and duration_hours.\n"
         "- Add 5+ activities (food, culture, experiences) and 3-5 practical key_insights.\n"
         "- Do NOT change city, country, currency or weather.\n\n"
@@ -111,6 +129,13 @@ def _build_with_llm(raw: dict, preferences: str) -> DestinationData:
 # ---------- Public API ----------
 def research_destination(city: str, preferences: str = "", use_llm: bool = True) -> DestinationData:
     """الـ entry point اللي Person 4 هيستدعيه جوه LangGraph."""
+    curated = load_curated(city)
+    if curated:  # المدن اللي عندنا بيانات مظبوطة ليها: الأماكن جاهزة والطقس حي
+        try:
+            _refresh_live_facts(curated)
+        except Exception as e:
+            log.warning("Live weather refresh failed for %s: %s", city, e)
+        return curated
     try:
         raw = gather_raw(city)
         if not raw["attractions"]:
