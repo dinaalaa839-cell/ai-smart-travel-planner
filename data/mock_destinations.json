@@ -254,5 +254,365 @@
       "Use Uber/Careem for easy pricing.",
       "Carry small cash for tips."
     ]
+  },
+  "rome": {
+    "city": "Rome",
+    "country": "Italy",
+    "currency": "EUR",
+    "attractions": [
+      {
+        "name": "Colosseum",
+        "category": "landmark",
+        "description": "Ancient Roman amphitheatre, the symbol of the city.",
+        "estimated_cost_usd": 20,
+        "duration_hours": 2.5,
+        "location": "Celio"
+      },
+      {
+        "name": "Roman Forum",
+        "category": "landmark",
+        "description": "Ruins of the center of ancient Roman public life.",
+        "estimated_cost_usd": 18,
+        "duration_hours": 2,
+        "location": "Forum"
+      },
+      {
+        "name": "Vatican Museums & Sistine Chapel",
+        "category": "museum",
+        "description": "Papal art collections ending at Michelangelo's ceiling.",
+        "estimated_cost_usd": 22,
+        "duration_hours": 4,
+        "location": "Vatican City"
+      },
+      {
+        "name": "Trevi Fountain",
+        "category": "landmark",
+        "description": "Baroque fountain, free to visit; toss a coin.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 0.5,
+        "location": "Trevi"
+      },
+      {
+        "name": "Pantheon",
+        "category": "religious",
+        "description": "Best preserved ancient Roman temple with its famous dome.",
+        "estimated_cost_usd": 5,
+        "duration_hours": 1,
+        "location": "Pigna"
+      },
+      {
+        "name": "St. Peter's Basilica",
+        "category": "religious",
+        "description": "Largest church in the world; free entry.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Vatican City"
+      }
+    ],
+    "activities": [
+      "Gelato tour",
+      "Pasta cooking class",
+      "Evening walk in Trastevere",
+      "Aperitivo on a rooftop",
+      "Piazza Navona stroll"
+    ],
+    "weather": {
+      "avg_temp_c": 15.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Book Colosseum and Vatican tickets online in advance.",
+      "Dress modestly for churches (covered shoulders and knees).",
+      "Most sights are walkable from the centre."
+    ]
+  },
+  "tokyo": {
+    "city": "Tokyo",
+    "country": "Japan",
+    "currency": "JPY",
+    "attractions": [
+      {
+        "name": "Senso-ji Temple",
+        "category": "religious",
+        "description": "Tokyo's oldest temple in historic Asakusa.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Asakusa"
+      },
+      {
+        "name": "Meiji Shrine",
+        "category": "religious",
+        "description": "Peaceful Shinto shrine inside a forest.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Shibuya"
+      },
+      {
+        "name": "Shibuya Crossing",
+        "category": "landmark",
+        "description": "The world's busiest pedestrian crossing.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 0.5,
+        "location": "Shibuya"
+      },
+      {
+        "name": "Tokyo Skytree",
+        "category": "landmark",
+        "description": "634 m tower with panoramic observation decks.",
+        "estimated_cost_usd": 22,
+        "duration_hours": 1.5,
+        "location": "Sumida"
+      },
+      {
+        "name": "teamLab Planets",
+        "category": "museum",
+        "description": "Immersive digital art museum.",
+        "estimated_cost_usd": 25,
+        "duration_hours": 2,
+        "location": "Toyosu"
+      },
+      {
+        "name": "Tsukiji Outer Market",
+        "category": "food",
+        "description": "Street food and fresh seafood stalls.",
+        "estimated_cost_usd": 15,
+        "duration_hours": 2,
+        "location": "Tsukiji"
+      }
+    ],
+    "activities": [
+      "Sushi and ramen tasting",
+      "Karaoke night",
+      "Akihabara electronics and anime shops",
+      "Day trip to Nikko or Kamakura",
+      "Cherry blossom or garden walk"
+    ],
+    "weather": {
+      "avg_temp_c": 15.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Get a Suica/Pasmo card for trains and metro.",
+      "Cash is still useful in small shops.",
+      "Tipping is not customary."
+    ]
+  },
+  "london": {
+    "city": "London",
+    "country": "United Kingdom",
+    "currency": "GBP",
+    "attractions": [
+      {
+        "name": "Tower of London",
+        "category": "landmark",
+        "description": "Historic castle housing the Crown Jewels.",
+        "estimated_cost_usd": 38,
+        "duration_hours": 3,
+        "location": "Tower Hill"
+      },
+      {
+        "name": "British Museum",
+        "category": "museum",
+        "description": "World history museum with free entry.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 3,
+        "location": "Bloomsbury"
+      },
+      {
+        "name": "London Eye",
+        "category": "landmark",
+        "description": "Giant observation wheel on the Thames.",
+        "estimated_cost_usd": 40,
+        "duration_hours": 0.5,
+        "location": "South Bank"
+      },
+      {
+        "name": "Westminster Abbey",
+        "category": "religious",
+        "description": "Gothic abbey, coronation church of British monarchs.",
+        "estimated_cost_usd": 33,
+        "duration_hours": 1.5,
+        "location": "Westminster"
+      },
+      {
+        "name": "Big Ben & Houses of Parliament",
+        "category": "landmark",
+        "description": "Iconic clock tower, best seen from the outside.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 0.5,
+        "location": "Westminster"
+      },
+      {
+        "name": "Borough Market",
+        "category": "food",
+        "description": "Historic food market near London Bridge.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Southwark"
+      }
+    ],
+    "activities": [
+      "Afternoon tea",
+      "West End show",
+      "Thames walk",
+      "Camden Market",
+      "Pub dinner"
+    ],
+    "weather": {
+      "avg_temp_c": 15.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Use contactless card or phone on Tube and buses.",
+      "Many top museums are free.",
+      "Carry an umbrella year-round."
+    ]
+  },
+  "barcelona": {
+    "city": "Barcelona",
+    "country": "Spain",
+    "currency": "EUR",
+    "attractions": [
+      {
+        "name": "Sagrada Família",
+        "category": "religious",
+        "description": "Gaudí's unfinished basilica.",
+        "estimated_cost_usd": 32,
+        "duration_hours": 2,
+        "location": "Eixample"
+      },
+      {
+        "name": "Park Güell",
+        "category": "nature",
+        "description": "Gaudí's mosaic park with city views.",
+        "estimated_cost_usd": 13,
+        "duration_hours": 2,
+        "location": "Gràcia"
+      },
+      {
+        "name": "Casa Batlló",
+        "category": "landmark",
+        "description": "Gaudí's colourful modernist house.",
+        "estimated_cost_usd": 40,
+        "duration_hours": 1.5,
+        "location": "Passeig de Gràcia"
+      },
+      {
+        "name": "La Rambla & La Boqueria",
+        "category": "shopping",
+        "description": "Famous boulevard and food market.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2,
+        "location": "Ciutat Vella"
+      },
+      {
+        "name": "Gothic Quarter",
+        "category": "landmark",
+        "description": "Medieval streets, cathedral and squares.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2.5,
+        "location": "Barri Gòtic"
+      },
+      {
+        "name": "Barceloneta Beach",
+        "category": "nature",
+        "description": "City beach with seafood restaurants.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2,
+        "location": "Barceloneta"
+      }
+    ],
+    "activities": [
+      "Tapas crawl",
+      "Flamenco show",
+      "Montjuïc cable car",
+      "Sunset at Bunkers del Carmel",
+      "Paella lunch"
+    ],
+    "weather": {
+      "avg_temp_c": 15.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Book Sagrada Família and Park Güell in advance.",
+      "Watch out for pickpockets on La Rambla.",
+      "Dinner starts late, around 9 pm."
+    ]
+  },
+  "new_york": {
+    "city": "New York",
+    "country": "United States",
+    "currency": "USD",
+    "attractions": [
+      {
+        "name": "Statue of Liberty & Ellis Island",
+        "category": "landmark",
+        "description": "Ferry visit to the symbol of freedom.",
+        "estimated_cost_usd": 25,
+        "duration_hours": 4,
+        "location": "Liberty Island"
+      },
+      {
+        "name": "Central Park",
+        "category": "nature",
+        "description": "Huge urban park in Manhattan.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2.5,
+        "location": "Manhattan"
+      },
+      {
+        "name": "Empire State Building",
+        "category": "landmark",
+        "description": "Art Deco skyscraper with observation decks.",
+        "estimated_cost_usd": 44,
+        "duration_hours": 1.5,
+        "location": "Midtown"
+      },
+      {
+        "name": "The Metropolitan Museum of Art",
+        "category": "museum",
+        "description": "One of the world's greatest art museums.",
+        "estimated_cost_usd": 30,
+        "duration_hours": 3.5,
+        "location": "Upper East Side"
+      },
+      {
+        "name": "Brooklyn Bridge",
+        "category": "landmark",
+        "description": "Walk across the historic bridge for skyline views.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Brooklyn"
+      },
+      {
+        "name": "Times Square",
+        "category": "landmark",
+        "description": "Bright lights and Broadway theaters.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1,
+        "location": "Midtown"
+      }
+    ],
+    "activities": [
+      "Broadway show",
+      "Pizza slice tour",
+      "High Line walk",
+      "Ferry to Staten Island (free)",
+      "Brooklyn food tour"
+    ],
+    "weather": {
+      "avg_temp_c": 15.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Subway is the fastest way around (OMNY tap-to-pay).",
+      "Tipping 18-20% is expected in restaurants.",
+      "Prices are listed before tax."
+    ]
   }
 }
