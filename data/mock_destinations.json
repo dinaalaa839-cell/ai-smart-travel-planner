@@ -1,0 +1,258 @@
+{
+  "paris": {
+    "city": "Paris",
+    "country": "France",
+    "currency": "EUR",
+    "attractions": [
+      {
+        "name": "Eiffel Tower",
+        "category": "landmark",
+        "description": "Iconic iron tower with city views.",
+        "estimated_cost_usd": 30,
+        "duration_hours": 2,
+        "location": "7th arr."
+      },
+      {
+        "name": "Louvre Museum",
+        "category": "museum",
+        "description": "World's largest art museum, home of the Mona Lisa.",
+        "estimated_cost_usd": 22,
+        "duration_hours": 4,
+        "location": "1st arr."
+      },
+      {
+        "name": "Notre-Dame Cathedral",
+        "category": "religious",
+        "description": "Gothic cathedral on Île de la Cité.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Île de la Cité"
+      },
+      {
+        "name": "Montmartre & Sacré-Cœur",
+        "category": "landmark",
+        "description": "Hilltop artists' quarter with great views.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 3,
+        "location": "18th arr."
+      },
+      {
+        "name": "Seine River Cruise",
+        "category": "nature",
+        "description": "Scenic boat tour past major monuments.",
+        "estimated_cost_usd": 18,
+        "duration_hours": 1,
+        "location": "Seine"
+      }
+    ],
+    "activities": [
+      "Café hopping",
+      "Seine cruise",
+      "Macaron tasting",
+      "Shopping on Champs-Élysées",
+      "Evening walk at Trocadéro"
+    ],
+    "weather": {
+      "avg_temp_c": 12.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Warm jacket and layers"
+    },
+    "key_insights": [
+      "Buy museum tickets online to skip lines.",
+      "Metro is the cheapest way around.",
+      "Many museums close on Mondays or Tuesdays."
+    ]
+  },
+  "istanbul": {
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "currency": "TRY",
+    "attractions": [
+      {
+        "name": "Hagia Sophia",
+        "category": "religious",
+        "description": "Historic Byzantine monument turned mosque.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 1.5,
+        "location": "Sultanahmet"
+      },
+      {
+        "name": "Topkapı Palace",
+        "category": "museum",
+        "description": "Ottoman sultans' palace and museum.",
+        "estimated_cost_usd": 20,
+        "duration_hours": 3,
+        "location": "Sultanahmet"
+      },
+      {
+        "name": "Grand Bazaar",
+        "category": "shopping",
+        "description": "One of the world's oldest covered markets.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2.5,
+        "location": "Fatih"
+      },
+      {
+        "name": "Bosphorus Cruise",
+        "category": "nature",
+        "description": "Boat ride between Europe and Asia.",
+        "estimated_cost_usd": 15,
+        "duration_hours": 2,
+        "location": "Bosphorus"
+      },
+      {
+        "name": "Galata Tower",
+        "category": "landmark",
+        "description": "Medieval tower with panoramic views.",
+        "estimated_cost_usd": 18,
+        "duration_hours": 1,
+        "location": "Galata"
+      }
+    ],
+    "activities": [
+      "Turkish breakfast",
+      "Hammam experience",
+      "Ferry to Kadıköy",
+      "Street food tour",
+      "Tea at Çamlıca hill"
+    ],
+    "weather": {
+      "avg_temp_c": 15.0,
+      "condition": "Partly cloudy",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Get an Istanbulkart for transport.",
+      "Dress modestly when visiting mosques.",
+      "Bargain politely in bazaars."
+    ]
+  },
+  "dubai": {
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "currency": "AED",
+    "attractions": [
+      {
+        "name": "Burj Khalifa",
+        "category": "landmark",
+        "description": "Tallest building in the world.",
+        "estimated_cost_usd": 45,
+        "duration_hours": 2,
+        "location": "Downtown"
+      },
+      {
+        "name": "Dubai Mall & Fountain",
+        "category": "shopping",
+        "description": "Huge mall with free fountain show.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 3,
+        "location": "Downtown"
+      },
+      {
+        "name": "Desert Safari",
+        "category": "nature",
+        "description": "Dune bashing, camel ride and dinner.",
+        "estimated_cost_usd": 60,
+        "duration_hours": 6,
+        "location": "Desert"
+      },
+      {
+        "name": "Dubai Creek & Al Fahidi",
+        "category": "landmark",
+        "description": "Old Dubai, abra rides and souks.",
+        "estimated_cost_usd": 2,
+        "duration_hours": 2.5,
+        "location": "Bur Dubai"
+      },
+      {
+        "name": "Jumeirah Beach",
+        "category": "nature",
+        "description": "Public beach facing Burj Al Arab.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2,
+        "location": "Jumeirah"
+      }
+    ],
+    "activities": [
+      "Gold & spice souk",
+      "Abra ride",
+      "Marina walk",
+      "Brunch",
+      "Sunset desert dinner"
+    ],
+    "weather": {
+      "avg_temp_c": 27.0,
+      "condition": "Clear sky",
+      "best_clothes": "Light breathable clothes, sunscreen and sunglasses"
+    },
+    "key_insights": [
+      "Summer is extremely hot, prefer Nov-Mar.",
+      "Metro is clean and cheap.",
+      "Book Burj Khalifa at sunset in advance."
+    ]
+  },
+  "cairo": {
+    "city": "Cairo",
+    "country": "Egypt",
+    "currency": "EGP",
+    "attractions": [
+      {
+        "name": "Pyramids of Giza",
+        "category": "landmark",
+        "description": "The last surviving wonder of the ancient world.",
+        "estimated_cost_usd": 15,
+        "duration_hours": 3,
+        "location": "Giza"
+      },
+      {
+        "name": "Egyptian Museum",
+        "category": "museum",
+        "description": "Vast collection of pharaonic antiquities.",
+        "estimated_cost_usd": 12,
+        "duration_hours": 3,
+        "location": "Tahrir"
+      },
+      {
+        "name": "Khan el-Khalili",
+        "category": "shopping",
+        "description": "Historic bazaar in Islamic Cairo.",
+        "estimated_cost_usd": 0,
+        "duration_hours": 2.5,
+        "location": "Islamic Cairo"
+      },
+      {
+        "name": "Citadel of Saladin",
+        "category": "landmark",
+        "description": "Medieval fortress with the Muhammad Ali Mosque.",
+        "estimated_cost_usd": 8,
+        "duration_hours": 2,
+        "location": "Citadel"
+      },
+      {
+        "name": "Nile Felucca Ride",
+        "category": "nature",
+        "description": "Sailboat ride on the Nile.",
+        "estimated_cost_usd": 6,
+        "duration_hours": 1,
+        "location": "Nile"
+      }
+    ],
+    "activities": [
+      "Koshary tasting",
+      "Nile dinner cruise",
+      "Coffee in El Fishawy",
+      "Sound & light show",
+      "Day trip to Saqqara"
+    ],
+    "weather": {
+      "avg_temp_c": 22.0,
+      "condition": "Clear sky",
+      "best_clothes": "Light jacket and comfortable clothes"
+    },
+    "key_insights": [
+      "Visit the Pyramids early morning.",
+      "Use Uber/Careem for easy pricing.",
+      "Carry small cash for tips."
+    ]
+  }
+}
