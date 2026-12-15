@@ -55,7 +55,7 @@ def load_fallback(city: str) -> DestinationData | None:
 def gather_raw(city: str) -> dict:
     geo = w.geocode(city)
     weather = w.get_weather(geo["lat"], geo["lon"])
-    attractions = p.get_attractions(geo["lat"], geo["lon"])
+    attractions = p.get_attractions(geo["lat"], geo["lon"], geo["name"])
     try:
         currency = c.get_currency(geo["country_code"])
     except Exception as e:  # العملة مش مهمة لدرجة نوقّف عليها الـ Agent
@@ -115,6 +115,12 @@ def research_destination(city: str, preferences: str = "", use_llm: bool = True)
         raw = gather_raw(city)
         if not raw["attractions"]:
             raise DestinationResearchError("No attractions found")
+        if len(raw["attractions"]) < 4:
+            # نتيجة ضعيفة: لو عندنا بيانات مظبوطة للمدينة دي (mock/cache) نستخدمها
+            fb = load_fallback(city)
+            if fb:
+                log.warning("Only %d attractions found for %s, using curated fallback", len(raw["attractions"]), city)
+                return fb
         if use_llm and os.getenv("ANTHROPIC_API_KEY"):
             try:
                 data = _build_with_llm(raw, preferences)
