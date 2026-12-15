@@ -118,3 +118,19 @@ def test_weak_results_use_curated_fallback(monkeypatch):
     monkeypatch.setattr(http, "get_json", fake_get_json)  # نتيجتين بس
     d = da.research_destination("Paris", use_llm=False)
     assert len(d.attractions) >= 4  # جت من الـ mock المظبوط
+
+
+def test_curated_city_uses_live_weather(monkeypatch):
+    monkeypatch.setattr(http, "get_json", fake_get_json)
+    d = da.research_destination("Paris", use_llm=False)
+    assert d.weather.avg_temp_c == 10.0          # طقس حي من الـ fake API
+    assert any("Eiffel" in a.name for a in d.attractions)  # أماكن مظبوطة
+
+
+@pytest.mark.parametrize("city", ["Rome", "Tokyo", "London", "Barcelona", "New York"])
+def test_more_curated_cities(monkeypatch, city):
+    def boom(*a, **k):
+        raise ConnectionError("down")
+    monkeypatch.setattr(http, "get_json", boom)
+    d = da.research_destination(city, use_llm=False)
+    assert len(d.attractions) >= 5
