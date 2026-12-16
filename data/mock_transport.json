@@ -1,0 +1,22 @@
+{
+  "paris": [
+    {"mode": "airport_transfer", "from_place": "CDG airport", "to_place": "city center", "price_usd": 18.0, "duration_hours": 0.9, "notes": "RER B train, cheapest reliable option."},
+    {"mode": "metro", "from_place": "city center", "to_place": "main attractions", "price_usd": 2.5, "duration_hours": 0.3, "per_day": true, "notes": "Single metro ticket."},
+    {"mode": "train", "from_place": "Paris", "to_place": "Versailles", "price_usd": 8.0, "duration_hours": 0.8, "notes": "Day trip by RER C."}
+  ],
+  "istanbul": [
+    {"mode": "airport_transfer", "from_place": "IST airport", "to_place": "city center", "price_usd": 12.0, "duration_hours": 1.2, "notes": "Metro plus tram is cheapest."},
+    {"mode": "metro", "from_place": "city center", "to_place": "main attractions", "price_usd": 1.5, "duration_hours": 0.3, "per_day": true, "notes": "Istanbulkart single ride."},
+    {"mode": "ferry", "from_place": "European side", "to_place": "Asian side", "price_usd": 2.0, "duration_hours": 0.4, "notes": "Cheap and scenic crossing."}
+  ],
+  "dubai": [
+    {"mode": "airport_transfer", "from_place": "DXB airport", "to_place": "city center", "price_usd": 10.0, "duration_hours": 0.6, "notes": "Metro red line from the airport."},
+    {"mode": "metro", "from_place": "city center", "to_place": "main attractions", "price_usd": 2.0, "duration_hours": 0.3, "per_day": true, "notes": "Nol card single trip."},
+    {"mode": "taxi", "from_place": "Dubai Marina", "to_place": "Downtown", "price_usd": 15.0, "duration_hours": 0.4, "notes": "Metered taxi, useful in summer heat."}
+  ],
+  "cairo": [
+    {"mode": "airport_transfer", "from_place": "CAI airport", "to_place": "city center", "price_usd": 8.0, "duration_hours": 0.8, "notes": "Airport taxi or ride-hailing app."},
+    {"mode": "metro", "from_place": "city center", "to_place": "main attractions", "price_usd": 0.5, "duration_hours": 0.3, "per_day": true, "notes": "Very cheap metro ticket."},
+    {"mode": "taxi", "from_place": "Downtown", "to_place": "Giza pyramids", "price_usd": 6.0, "duration_hours": 0.6, "notes": "Ride-hailing is easiest."}
+  ]
+}

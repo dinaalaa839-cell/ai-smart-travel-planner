@@ -2,6 +2,8 @@
 from langchain_core.tools import tool
 
 from tools import weather as w, places as p, country as c
+from tools.hotels import get_hotels
+from tools.transport import get_transport
 
 
 @tool
@@ -25,4 +27,10 @@ def get_destination_overview(city: str) -> dict:
     return {"city": g["name"], "country": g["country"], "currency": c.get_currency(g["country_code"])}
 
 
-ALL_TOOLS = [get_weather, get_attractions, get_destination_overview]
+@tool
+def get_hotels_and_transport(city: str, nights: int = 3) -> dict:
+    """Get hotel options and transport options for a city, with estimated USD costs."""
+    return {"hotels": get_hotels(city, nights), "transport": get_transport(city, nights)}
+
+
+ALL_TOOLS = [get_weather, get_attractions, get_destination_overview, get_hotels_and_transport]
