@@ -22,3 +22,44 @@ data = research_destination("Paris", preferences="museums")   # -> DestinationDa
 
 ## LangGraph
 `tools/langchain_tools.py` فيه `ALL_TOOLS`، و`research_destination` تصلح تكون node مباشرة.
+
+---
+
+## Hotel & Transport Agent (Person 3)
+
+### التشغيل
+```bash
+python -m agents.hotel_transport_agent Paris --nights 4 --budget 800
+python -m pytest
+```
+
+### الاستخدام من باقي الفريق
+```python
+from agents.hotel_transport_agent import find_stay_and_transport
+
+stay = find_stay_and_transport(
+    "Paris",            # نفس المدينة اللي اتبعتت للـ Destination Agent
+    nights=4,
+    budget_usd=800,     # من الـ Budget Agent (اختياري)
+    destination=destination_data,  # DestinationData من Person 1 (اختياري)
+)                       # -> HotelTransportData
+```
+
+- **المدخلات:** المدينة، عدد الليالي، الميزانية الكلية للفرد (اختياري)، و`DestinationData` (اختياري).
+- **المخرجات:** `HotelTransportData` (انظر `schemas/hotel_transport.py`): فنادق، وسايل انتقال، إجمالي الفندق، إجمالي الانتقال، الإجمالي الكلي، وهل داخل الميزانية.
+- كل التكاليف `USD` للفرد، زي باقي الـ Agents.
+- المدن اللي ليها بيانات منسقة: باريس، إسطنبول، دبي، القاهرة (`data/mock_hotels.json` و `data/mock_transport.json`). أي مدينة تانية بترجع تقدير تقريبي.
+- **الأسعار ما بتتكتبش بواسطة الـ LLM أبدًا**؛ بتيجي من البيانات أو من التقدير، عشان ما يخترعش أرقام.
+
+### LangGraph
+`get_hotels_and_transport` موجودة في `tools/langchain_tools.py` ضمن `ALL_TOOLS`،
+و`find_stay_and_transport` تصلح تكون node مباشرة بعد الـ Budget Agent.
+
+### تشغيل كامل ببيانات اللي قبلك
+```bash
+python demo_person3.py                 # باريس، ميزانية 1800، 5 أيام
+python demo_person3.py Istanbul 1200 4 # مدينة وميزانية وأيام تانية
+```
+`demo_person3.py` بينادي Destination Agent (Person 1) وياخد `DestinationData`،
+وبيقرا الـ handoff بتاع Budget Agent (Person 2) من `data/person3_handoff_example.json`،
+وبعدين بينادي `find_stay_and_transport` ويطبع النتيجة بشكل مقروء.

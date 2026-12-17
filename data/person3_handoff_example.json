@@ -1,0 +1,25 @@
+{
+  "destination": "paris",
+  "days": 5,
+  "total_budget_usd": 1800.0,
+  "max_hotel_budget_total": 450.0,
+  "max_hotel_budget_per_night": 112.5,
+  "max_transport_budget_total": 252.0,
+  "max_transport_budget_per_day": 50.4,
+  "food_budget_total": 360.0,
+  "food_budget_per_day": 72.0,
+  "attractions_activities_budget_total": 558.0,
+  "estimated_attractions_cost_usd": 70.0,
+  "remaining_or_deficit_usd": 488.0,
+  "budget_status": "comfortable",
+  "allocation_percentages": {
+    "Hotel / Accommodation": 25.0,
+    "Transportation": 14.0,
+    "Food & Dining": 20.0,
+    "Attractions & Activities": 31.0,
+    "Contingency": 10.0
+  },
+  "handoff_notes_for_person_3": [
+    "Use max_hotel_budget_total=$450.00 as the total accommodation cap."
+  ]
+}
