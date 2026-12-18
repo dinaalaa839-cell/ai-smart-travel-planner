@@ -63,3 +63,18 @@ python demo_person3.py Istanbul 1200 4 # مدينة وميزانية وأيام 
 `demo_person3.py` بينادي Destination Agent (Person 1) وياخد `DestinationData`،
 وبيقرا الـ handoff بتاع Budget Agent (Person 2) من `data/person3_handoff_example.json`،
 وبعدين بينادي `find_stay_and_transport` ويطبع النتيجة بشكل مقروء.
+
+
+---
+
+## GUI (Person 4) - Streamlit app
+
+```bash
+python -m venv venv
+venv\Scripts\activate          # Windows
+pip install -r requirements.txt
+python -m streamlit run app.py
+```
+`app.py` talks to the backend **only** through `integration.orchestrator.plan_trip()`.
+Helper modules live in `gui/` (styles, pure helpers, map geocoding, PDF report).
+Tests: `python -m pytest tests/test_gui_helpers.py tests/test_gui_app.py`
