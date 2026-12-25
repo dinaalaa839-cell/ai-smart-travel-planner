@@ -1,6 +1,6 @@
-
 """Main orchestrator for the AI Smart Travel Planner."""
 
+from rag.retriever import retrieve
 from integration.destination_adapter import run_destination_agent
 from integration.budget_adapter import run_budget_agent
 from integration.hotel_transport_adapter import run_hotel_transport_agent
@@ -40,6 +40,12 @@ def plan_trip(
         budget_handoff=budget["handoff"],
         destination=destination,
     )
+
+    # RAG: add passages from our own documents
+    hits = retrieve(city, " ".join(preferences))
+    destination["key_insights"] += [
+        f"{h['text']} (source: {h['source']})" for h in hits
+    ]
 
     # Step 4: Combine all results
     return {
