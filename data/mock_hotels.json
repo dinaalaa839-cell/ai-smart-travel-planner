@@ -1,0 +1,23 @@
+{
+  "paris": [
+    {"name": "Hotel du Marais", "area": "Le Marais", "category": "mid", "price_per_night_usd": 140.0, "rating": 8.5, "notes": "Central, walking distance to Notre-Dame."},
+    {"name": "Montmartre Budget Rooms", "area": "Montmartre", "category": "budget", "price_per_night_usd": 65.0, "rating": 7.4, "notes": "Simple rooms, good metro links."},
+    {"name": "Seine View Grand", "area": "7th arrondissement", "category": "luxury", "price_per_night_usd": 320.0, "rating": 9.2, "notes": "River views, near the Eiffel Tower."},
+    {"name": "Gare du Nord Stopover", "area": "10th arrondissement", "category": "budget", "price_per_night_usd": 58.0, "rating": 7.1, "notes": "Best for early trains, basic comfort."}
+  ],
+  "istanbul": [
+    {"name": "Sultanahmet Guesthouse", "area": "Sultanahmet", "category": "budget", "price_per_night_usd": 40.0, "rating": 8.0, "notes": "Walking distance to Hagia Sophia."},
+    {"name": "Beyoglu Boutique", "area": "Beyoglu", "category": "mid", "price_per_night_usd": 85.0, "rating": 8.7, "notes": "Close to Istiklal Street and cafes."},
+    {"name": "Bosphorus Grand", "area": "Besiktas", "category": "luxury", "price_per_night_usd": 190.0, "rating": 9.0, "notes": "Bosphorus views, ferry nearby."}
+  ],
+  "dubai": [
+    {"name": "Deira Budget Inn", "area": "Deira", "category": "budget", "price_per_night_usd": 55.0, "rating": 7.3, "notes": "Near the gold souk and metro."},
+    {"name": "Marina Mid Suites", "area": "Dubai Marina", "category": "mid", "price_per_night_usd": 135.0, "rating": 8.6, "notes": "Walk to the beach and JBR."},
+    {"name": "Downtown Skyline Hotel", "area": "Downtown", "category": "luxury", "price_per_night_usd": 310.0, "rating": 9.3, "notes": "Burj Khalifa views."}
+  ],
+  "cairo": [
+    {"name": "Downtown Cairo Hostel", "area": "Downtown", "category": "budget", "price_per_night_usd": 25.0, "rating": 7.8, "notes": "Cheap and central, near the metro."},
+    {"name": "Zamalek Boutique", "area": "Zamalek", "category": "mid", "price_per_night_usd": 70.0, "rating": 8.5, "notes": "Quiet island district, cafes nearby."},
+    {"name": "Nile Corniche Hotel", "area": "Garden City", "category": "luxury", "price_per_night_usd": 150.0, "rating": 9.0, "notes": "Nile views, close to the museum."}
+  ]
+}
