@@ -1,4 +1,3 @@
-
 """Adapter for running Person 2 Budget Agent without modifying their files."""
 
 import json
@@ -16,6 +15,7 @@ def run_budget_agent(
     total_budget_usd: float,
     days: int,
     preferences=None,
+    destination_info: dict | None = None,
 ) -> dict:
     """Run the original Budget Agent in an isolated Python process."""
 
@@ -24,6 +24,7 @@ def run_budget_agent(
         "total_budget_usd": total_budget_usd,
         "days": days,
         "preferences": preferences or [],
+        "destination_info": destination_info,
     }
 
     agent_code = """
