@@ -78,3 +78,22 @@ python -m streamlit run app.py
 `app.py` talks to the backend **only** through `integration.orchestrator.plan_trip()`.
 Helper modules live in `gui/` (styles, pure helpers, map geocoding, PDF report).
 Tests: `python -m pytest tests/test_gui_helpers.py tests/test_gui_app.py`
+
+
+## Pattern: Sequential Pipeline
+Destination Agent -> Budget Agent -> Hotel & Transport Agent.
+Each step depends on the previous one: the budget uses the attraction costs,
+and the hotel agent uses the budget limits.
+
+## RAG
+We search our own documents (data/docs) using TF-IDF and add the
+matching passages, with their source, to the trip insights.
+
+## Guardrails
+1. Input validation for city, budget and days (gui/helpers.py).
+2. Schema validation with Pydantic (schemas/).
+3. Weather and currency come from APIs, never from the LLM (agents/destination_agent.py).
+4. Over-budget results need the user's approval (agents/hotel_transport_agent.py).
+
+## Test Results
+59 tests passed (49 in tests/, 10 in budget_agent_task2/).
