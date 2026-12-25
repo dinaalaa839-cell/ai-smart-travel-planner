@@ -13,3 +13,4 @@ folium>=0.17
 streamlit-folium>=0.22
 plotly>=5.20
 reportlab>=4.0
+scikit-learn
