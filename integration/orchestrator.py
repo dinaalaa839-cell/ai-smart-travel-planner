@@ -32,6 +32,7 @@ def plan_trip(
         total_budget_usd=total_budget_usd,
         days=days,
         preferences=preferences,
+        destination_info=destination,
     )
 
     # Step 3: Find hotels and transportation
