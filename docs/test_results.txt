@@ -1,0 +1,78 @@
+AI Smart Travel Planner - test results (2026-12-26)
+
+$ python -m pytest -v
+tests/test_agent.py::test_weather_parsing PASSED
+tests/test_agent.py::test_attractions_filter_and_classify PASSED
+tests/test_agent.py::test_full_flow_without_llm PASSED
+tests/test_agent.py::test_fallback_to_mock_when_api_down PASSED
+tests/test_agent.py::test_unknown_city_and_api_down_raises PASSED
+tests/test_agent.py::test_junk_filtered_and_deduped PASSED
+tests/test_agent.py::test_classify_whole_words PASSED
+tests/test_agent.py::test_currency_fallback_when_api_fails PASSED
+tests/test_agent.py::test_opentripmap_path PASSED
+tests/test_agent.py::test_weak_results_use_curated_fallback PASSED
+tests/test_agent.py::test_curated_city_uses_live_weather PASSED
+tests/test_agent.py::test_more_curated_cities[Rome] PASSED
+tests/test_agent.py::test_more_curated_cities[Tokyo] PASSED
+tests/test_agent.py::test_more_curated_cities[London] PASSED
+tests/test_agent.py::test_more_curated_cities[Barcelona] PASSED
+tests/test_agent.py::test_more_curated_cities[New York] PASSED
+tests/test_gui_app.py::test_curated_cities_render[Paris-1800.0-5] PASSED
+tests/test_gui_app.py::test_curated_cities_render[Cairo-900.0-4] PASSED
+tests/test_gui_app.py::test_curated_cities_render[London-2000.0-5] PASSED
+tests/test_gui_app.py::test_validation_blocks_bad_input PASSED
+tests/test_gui_app.py::test_zero_budget_blocked PASSED
+tests/test_gui_app.py::test_unsupported_city_shows_friendly_error_not_crash PASSED
+tests/test_gui_helpers.py::test_validation PASSED
+tests/test_gui_helpers.py::test_parse_prefs_dedupes PASSED
+tests/test_gui_helpers.py::test_parse_latlon_never_guesses PASSED
+tests/test_gui_helpers.py::test_itinerary_uses_every_attraction_once[1] PASSED
+tests/test_gui_helpers.py::test_itinerary_uses_every_attraction_once[2] PASSED
+tests/test_gui_helpers.py::test_itinerary_uses_every_attraction_once[3] PASSED
+tests/test_gui_helpers.py::test_itinerary_uses_every_attraction_once[5] PASSED
+tests/test_gui_helpers.py::test_itinerary_uses_every_attraction_once[9] PASSED
+tests/test_gui_helpers.py::test_itinerary_empty PASSED
+tests/test_gui_helpers.py::test_friendly_error PASSED
+tests/test_gui_helpers.py::test_resolve_points_accepts_verified_and_rejects_far_results PASSED
+tests/test_gui_helpers.py::test_resolve_points_ignores_duplicate_city_centre_coordinates PASSED
+tests/test_gui_helpers.py::test_resolve_points_uses_unique_backend_coordinates_even_when_offline PASSED
+tests/test_gui_helpers.py::test_pdf_handles_missing_fields_and_unicode PASSED
+tests/test_hotel_transport.py::test_mock_hotels_are_valid PASSED
+tests/test_hotel_transport.py::test_known_city_without_budget PASSED
+tests/test_hotel_transport.py::test_unknown_city_falls_back_to_estimate PASSED
+tests/test_hotel_transport.py::test_budget_agent_handoff_is_consumed PASSED
+tests/test_hotel_transport.py::test_impossible_hotel_cap_flags_reallocation PASSED
+tests/test_hotel_transport.py::test_big_budget_fits PASSED
+tests/test_hotel_transport.py::test_bad_inputs_rejected PASSED
+tests/test_hotel_transport.py::test_negative_price_rejected PASSED
+tests/test_rag.py::test_finds_museum_info PASSED
+tests/test_rag.py::test_finds_food_info PASSED
+tests/test_rag.py::test_unknown_city_returns_nothing PASSED
+tests/test_rag.py::test_every_city_has_documents[Paris] PASSED
+tests/test_rag.py::test_every_city_has_documents[Istanbul] PASSED
+tests/test_rag.py::test_every_city_has_documents[Dubai] PASSED
+tests/test_rag.py::test_every_city_has_documents[Cairo] PASSED
+tests/test_rag.py::test_every_city_has_documents[Rome] PASSED
+tests/test_rag.py::test_every_city_has_documents[Tokyo] PASSED
+tests/test_rag.py::test_every_city_has_documents[London] PASSED
+tests/test_rag.py::test_every_city_has_documents[Barcelona] PASSED
+tests/test_rag.py::test_every_city_has_documents[New York] PASSED
+tests/test_rag.py::test_preference_matches_topic[museums-museum] PASSED
+tests/test_rag.py::test_preference_matches_topic[history-history] PASSED
+tests/test_rag.py::test_preference_matches_topic[food-food] PASSED
+tests/test_schema.py::test_all_mocks_are_valid PASSED
+tests/test_schema.py::test_negative_cost_rejected PASSED
+============================== 61 passed in 5.98s ==============================
+
+$ cd budget_agent_task2 && python -m pytest -v
+test_budget_agent.py::test_allocations_sum_to_total PASSED
+test_budget_agent.py::test_daily_budget_is_total_divided_by_days PASSED
+test_budget_agent.py::test_status_over_budget_when_attractions_exceed_available_room PASSED
+test_budget_agent.py::test_zero_budget_is_explicit_warning PASSED
+test_budget_agent.py::test_negative_budget_rejected PASSED
+test_budget_agent.py::test_non_positive_days_rejected[0] PASSED
+test_budget_agent.py::test_non_positive_days_rejected[-2] PASSED
+test_budget_agent.py::test_unknown_destination_fallback PASSED
+test_budget_agent.py::test_node_returns_partial_update_without_replacing_other_state PASSED
+test_budget_agent.py::test_save_outputs_creates_both_json_files PASSED
+============================== 10 passed in 0.03s ==============================
